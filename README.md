@@ -49,6 +49,3 @@ Git | GitHub | VS Code | Postman
 
 ---
 
-align="center">
-&#x20; \<i>"Always learning. Always building. Always improving."\</i> 
-
