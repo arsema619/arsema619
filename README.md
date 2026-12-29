@@ -2,8 +2,6 @@
 
 ### 💻 Software Engineering Student | Full Stack Developer | AI Enthusiast
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Backend+Development+Enthusiast;Building+Real-World+Applications;Learning+and+Growing+Every+Day](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Software+Engineering+Student;Backend+Development+Enthusiast;Building+Real-World+Applications;Learning+and+Growing+Every+Day)" /> \</p>
-
 📍 Addis Ababa, Ethiopia
 🎓 Software Engineering Student at Addis Ababa Science and Technology University (AASTU)
 
@@ -51,7 +49,6 @@ Git | GitHub | VS Code | Postman
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Always learning. Always building. Always improving."\</i> 🚀
-\</p>
+align="center">
+&#x20; \<i>"Always learning. Always building. Always improving."\</i> 
 
